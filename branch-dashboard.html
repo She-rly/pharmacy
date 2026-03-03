@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Branch Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Branch Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+
+    <!-- Request Stock Form -->
+    <div class="card">
+         <h3>Request Stock</h3>
+        <select id="branch">
+    <option value="">Select Branch</option>
+    <option value="Embu">Embu</option>
+    <option value="Chuka">Chuka</option>
+    <option value="Nairobi">Nairobi</option>
+    <option value="Kirinyaga">Kirinyaga</option>
+</select>
+
+        <input type="text" id="medicine" placeholder="Medicine Name">
+        <input type="number" id="quantity" placeholder="Quantity">
+        <button onclick="sendRequest()">Send Request</button>
+        <p id="requestMsg"></p>
+    </div>
+
+    <!-- Your Requests Table -->
+    <div class="card table-card">
+        <h3>Your Requests</h3>
+        <table id="branch-requests-table">
+            <thead>
+                <tr>
+                    <th>Request ID</th>
+                    <th>Medicine</th>
+                    <th>Quantity</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

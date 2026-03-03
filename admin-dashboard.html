@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Admin Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+    <!-- STATISTICS -->
+<div class="card">
+    <h3>Total Branches</h3>
+    <h2 id="totalBranches">0</h2>
+</div>
+
+<div class="card">
+    <h3>Total Stock</h3>
+    <h2 id="totalStock">0</h2>
+</div>
+
+<div class="card">
+    <h3>Pending Requests</h3>
+    <h2 id="pendingRequests">0</h2>
+</div>
+
+
+    <!-- Branch Overview Table -->
+    <div class="card table-card">
+        <h3>Branches Overview</h3>
+        <table id="branches-table">
+            <thead>
+                <tr>
+                    <th>Branch ID</th>
+                    <th>Name</th>
+                    <th>Stock Level</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <!-- Stock Requests Table -->
+    <div class="card table-card">
+        <h3>Pending Stock Requests</h3>
+        <table id="requests-table">
+            <thead>
+                <tr>
+                    <th>Request ID</th>
+                    <th>Branch</th>
+                    <th>Medicine</th>
+                    <th>Quantity</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
